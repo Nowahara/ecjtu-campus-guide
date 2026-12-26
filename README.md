@@ -2,6 +2,7 @@
 
 > 纯静态 Web 前端综合大作业：原生 HTML / CSS / JavaScript，无框架、无构建步骤、无后端，可直接用 VS Code 打开，也可部署到 GitHub Pages 在线分享。
 > 当前版本：**15 个真实点位**（已删除教35栋）、**7 个页面**、**9 张楼宇配图**。
+> **在线访问（GitHub Pages）**：https://nowahara.github.io/ecjtu-campus-guide/
 
 ---
 
