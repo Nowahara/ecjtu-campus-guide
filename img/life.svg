@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" role="img" aria-label="食堂示意图">
+  <rect width="640" height="360" fill="#F7F1EC"/>
+  <rect x="0" y="285" width="640" height="75" fill="#EFE5DB"/>
+  <rect x="110" y="110" width="420" height="175" rx="10" fill="#FCF9F6" stroke="#DCC0A9" stroke-width="3"/>
+  <path d="M95 115 L320 55 L545 115 Z" fill="#C97845"/>
+  <g fill="#F0E1D4" stroke="#DCC0A9" stroke-width="2">
+    <rect x="150" y="155" width="100" height="90" rx="4"/>
+    <rect x="270" y="155" width="100" height="90" rx="4"/>
+    <rect x="390" y="155" width="100" height="90" rx="4"/>
+  </g>
+  <rect x="295" y="230" width="50" height="55" rx="4" fill="#E4D3C2" stroke="#DCC0A9" stroke-width="2"/>
+  <circle cx="70" cy="275" r="28" fill="#E2EDE0"/><circle cx="575" cy="275" r="30" fill="#E2EDE0"/>
+</svg>

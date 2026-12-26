@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" role="img" aria-label="运动与景点示意图">
+  <rect width="640" height="360" fill="#EDF3EE"/>
+  <rect x="0" y="285" width="640" height="75" fill="#E3ECE2"/>
+  <rect x="70" y="70" width="290" height="190" rx="85" fill="#E9D8C9" stroke="#D4B69D" stroke-width="3"/>
+  <rect x="100" y="100" width="230" height="130" rx="58" fill="#DCEBDA" stroke="#BFD4BC" stroke-width="2"/>
+  <path d="M215 100 V230 M100 165 H330" stroke="#BFD4BC" stroke-width="2"/>
+  <path d="M410 240 Q440 195 500 205 Q560 190 580 240 Q560 275 495 272 Q430 278 410 240 Z" fill="#D8E8E5" stroke="#B6D2CD" stroke-width="2"/>
+  <circle cx="495" cy="125" r="28" fill="#C9DFC6"/><circle cx="545" cy="140" r="20" fill="#C9DFC6"/>
+</svg>

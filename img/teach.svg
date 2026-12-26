@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" role="img" aria-label="教学楼示意图">
+  <rect width="640" height="360" fill="#EDF3EE"/>
+  <rect x="0" y="285" width="640" height="75" fill="#E3ECE2"/>
+  <rect x="120" y="85" width="400" height="200" rx="8" fill="#FAFBF8" stroke="#B6CDBE" stroke-width="3"/>
+  <rect x="105" y="70" width="430" height="24" rx="6" fill="#1F6B5C"/>
+  <g fill="#DCE7DF" stroke="#B6CDBE" stroke-width="2">
+    <rect x="150" y="120" width="70" height="55" rx="4"/>
+    <rect x="250" y="120" width="70" height="55" rx="4"/>
+    <rect x="350" y="120" width="70" height="55" rx="4"/>
+    <rect x="450" y="120" width="45" height="55" rx="4"/>
+    <rect x="150" y="200" width="70" height="55" rx="4"/>
+    <rect x="250" y="200" width="70" height="55" rx="4"/>
+    <rect x="350" y="200" width="70" height="55" rx="4"/>
+    <rect x="450" y="200" width="45" height="85" rx="4" fill="#E4ECE5"/>
+  </g>
+  <path d="M280 285 V230 H360 V285" fill="#DCE7DF" stroke="#B6CDBE" stroke-width="2"/>
+  <circle cx="80" cy="275" r="28" fill="#C9DFC6"/><circle cx="570" cy="270" r="34" fill="#C9DFC6"/>
+</svg>
